@@ -1,0 +1,10 @@
+{
+  "name": "devel-code-glauco-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Plataforma profissional interativa de apresentacao e candidatura de Glauco Guedes para a Develcode.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "preview": "python3 -m http.server 8080"
+  }
+}

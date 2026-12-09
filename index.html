@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEVELCODE × GLAUCO GUEDES | Candidatura Interativa &amp; Engenharia</title>
+  <meta name="description" content="Apresentação profissional interativa e personalizada de Glauco Guedes de Lima Sobrinho para a Develcode. Full Stack Developer, Infraestrutura de TI, Cloud AWS e IA Aplicada.">
+  <meta name="author" content="Glauco Guedes de Lima Sobrinho">
+  <meta name="theme-color" content="#0052ff">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DEVELCODE × GLAUCO GUEDES — Own the Shift">
+  <meta property="og:description" content="Não estou apenas enviando meu currículo. Estou apresentando o que posso construir, como posso contribuir e por que gostaria de fazer parte da Develcode.">
+  <meta property="og:image" content="./assets/images/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- PWA & Ícones -->
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+
+  <!-- Fontes Institucionais (Plus Jakarta Sans, Inter & JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos Modulares -->
+  <link rel="stylesheet" href="./src/css/tokens.css">
+  <link rel="stylesheet" href="./src/css/layout.css">
+  <link rel="stylesheet" href="./src/css/components.css">
+</head>
+<body>
+  <a href="#inicio" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Barra de Navegação Flutuante (Identidade Develcode) -->
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <a href="#inicio" class="brand-lockup" aria-label="Develcode vezes Glauco Guedes">
+        <img src="./assets/icons/develcode-mark.svg" alt="" class="brand-mark" width="30" height="30">
+        <span class="brand-text">
+          <span class="brand-title">Develcode <span>× Glauco</span></span>
+          <span class="brand-sub">Own the Shift · Candidatura</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#inicio">01 Início</a></li>
+        <li><a href="#develcode">02 Develcode</a></li>
+        <li><a href="#quem-sou-eu">03 Perfil</a></li>
+        <li><a href="#entregas">04 Entregas</a></li>
+        <li><a href="#experiencia">05 Experiência</a></li>
+        <li><a href="#projetos">06 Projetos</a></li>
+        <li><a href="#stack">07 Stack</a></li>
+        <li><a href="#diferenciais">08 Diferenciais</a></li>
+        <li><a href="#proposta">09 Proposta</a></li>
+        <li><a href="#contato">10 Contato</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" id="btn-motion-toggle" class="btn-motion-toggle" aria-pressed="false" title="Alternar animações 3D e movimento">
+          3D/Motion: <span>Ativo</span>
+        </button>
+        <button type="button" id="btn-nav-ai" class="btn-nav-ai">
+          <span>✦</span> DEVEL AI
+        </button>
+        <button type="button" id="btn-mobile-menu" class="btn-mobile-menu" aria-label="Abrir menu de navegação" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+
+      <div class="scroll-progress-bar" aria-hidden="true">
+        <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-label="Menu de seções">
+    <ul>
+      <li><a href="#inicio">01 · Introdução</a></li>
+      <li><a href="#develcode">02 · Por que Develcode?</a></li>
+      <li><a href="#quem-sou-eu">03 · Quem Sou Eu</a></li>
+      <li><a href="#entregas">04 · O Que Posso Entregar</a></li>
+      <li><a href="#experiencia">05 · Experiência</a></li>
+      <li><a href="#projetos">06 · Projetos</a></li>
+      <li><a href="#stack">07 · Stack Tecnológica</a></li>
+      <li><a href="#diferenciais">08 · Diferenciais</a></li>
+      <li><a href="#proposta">09 · Proposta</a></li>
+      <li><a href="#contato">10 · Contato</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         01 — INTRODUÇÃO CINEMATOGRÁFICA
+         ===================================================================== -->
+    <section id="inicio" class="hero-section">
+      <div id="hero-canvas-container" aria-hidden="true"></div>
+      <div class="prismatic-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            DEVELCODE × GLAUCO GUEDES · OWN THE SHIFT
+          </div>
+
+          <h1 class="hero-name">
+            GLAUCO GUEDES<span class="cursor-bar" aria-hidden="true"></span>
+          </h1>
+
+          <p class="hero-role">
+            FULL STACK DEVELOPER | SOFTWARE &amp; TECHNOLOGY
+          </p>
+
+          <p class="hero-tagline">
+            “Transformando conhecimento, iniciativa e tecnologia em soluções.”
+          </p>
+
+          <p class="hero-manifesto">
+            Não estou apenas enviando meu currículo. Estou apresentando o que posso construir, como posso contribuir e por que gostaria de fazer parte da Devel Code.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#develcode" class="btn-primary">
+              Iniciar Experiência ↓
+            </a>
+            <button type="button" id="btn-hero-ai" class="btn-secondary-dark">
+              ✦ Perguntar ao DEVEL AI
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-telemetry-card" aria-label="Painel interativo de perfil">
+          <button type="button" id="shift-keycap-btn" class="shift-keycap-btn" title="Clique para alternar a lente técnica">
+            <span class="shift-keycap-label">OWN THE SHIFT.</span>
+            <span class="shift-keycap-sub">Clique na tecla para alternar foco técnico ↻</span>
+          </button>
+
+          <div class="telemetry-rows">
+            <div class="telemetry-row">
+              <span class="telemetry-key">LENTE ATIVA</span>
+              <span class="telemetry-val" id="telemetry-mode-value">Full Stack + Infraestrutura</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key">STACK BASE</span>
+              <span class="telemetry-val" id="telemetry-focus-value">Python · JS/ES6+ · SQL · Linux · AWS</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key">FORMAÇÃO</span>
+              <span class="telemetry-val">ADS · UniFatecie (2026–2028)</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key">CERTIFICAÇÃO</span>
+              <span class="telemetry-val">AWS Cloud Practitioner (2028)</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="telemetry-key">BASE / MODELO</span>
+              <span class="telemetry-val">Catolé do Rocha – PB · Remoto</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         02 — POR QUE A DEVEL CODE?
+         ===================================================================== -->
+    <section id="develcode" class="section-light">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">02 · Alinhamento Estratégico</span>
+          <h2 class="section-title">Por que a <span class="accent">Devel Code?</span></h2>
+          <p class="section-lead">
+            Esta apresentação foi construída especificamente para a Develcode porque admiro a forma como a empresa conecta engenharia de software, infraestrutura cloud, dados e inteligência artificial com responsabilidade humana e entrega real em produção.
+          </p>
+        </header>
+
+        <div class="develcode-banner reveal-item">
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.75rem;color:#93c5fd;letter-spacing:0.1em;text-transform:uppercase;">
+              DEVELCODE · OWN THE SHIFT
+            </span>
+            <div class="develcode-formula">
+              SHIFT = <span>Software em Produção.</span>
+            </div>
+            <p style="color:#cbd5e1;font-size:0.96rem;line-height:1.65;">
+              A visão da Develcode — sintetizada na frase <em>“A IA acelera. Pessoas dão a direção.”</em> e na abertura nacional <em>“O talento importa, não o CEP”</em> — representa exatamente o ambiente em que desejo construir minha evolução profissional: próximo de desafios reais, com mentoria, rigor técnico e aprendizado contínuo.
+            </p>
+          </div>
+
+          <div class="develcode-facts">
+            <div class="fact-chip">
+              <strong>+12 anos</strong>
+              <span>de engenharia e evolução digital</span>
+            </div>
+            <div class="fact-chip">
+              <strong>+150</strong>
+              <span>especialistas em 18 estados</span>
+            </div>
+            <div class="fact-chip">
+              <strong>GPTW</strong>
+              <span>certificada desde 2021</span>
+            </div>
+            <div class="fact-chip">
+              <strong>Shift OS</strong>
+              <span>Build · Data &amp; AI · Cloud</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="pillar-tabs" class="pillar-tabs" role="tablist" aria-label="Pilares da Develcode"></div>
+        <div id="pillar-panel" class="pillar-panel reveal-item"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         03 — QUEM SOU EU
+         ===================================================================== -->
+    <section id="quem-sou-eu" class="section-dark">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">03 · Identidade Profissional</span>
+          <h2 class="section-title">Quem <span class="accent">Sou Eu</span></h2>
+          <p class="section-lead">
+            Sou <strong>Glauco Guedes de Lima Sobrinho</strong>, profissional de Tecnologia da Informação e Desenvolvedor Full Stack em formação contínua, natural de Catolé do Rocha (Paraíba).
+          </p>
+        </header>
+
+        <div class="bento-about">
+          <article class="bento-card span-7 reveal-item">
+            <span class="bento-label">Trajetória &amp; Evolução</span>
+            <h3 class="bento-title">Da linha de frente da infraestrutura à engenharia de software</h3>
+            <p class="bento-text" style="margin-bottom:14px;">
+              Minha relação com tecnologia começou pela prática direta: diagnosticando hardware, configurando redes, administrando servidores Windows e atendendo usuários em cenários reais onde estabilidade e agilidade fazem toda a diferença.
+            </p>
+            <p class="bento-text">
+              Ao lidar diariamente com dezenas de demandas técnicas, percebi que o próximo passo natural era <strong>construir soluções próprias</strong> — unindo programação, automação de rotinas, computação em nuvem AWS e inteligência artificial para resolver problemas na raiz.
+            </p>
+          </article>
+
+          <article class="bento-card span-5 reveal-item">
+            <span class="bento-label">Formação &amp; Idiomas</span>
+            <h3 class="bento-title">Base Acadêmica Sólida</h3>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;font-size:0.9rem;color:var(--text-on-dark-muted);">
+              <li>
+                <strong style="color:#fff;display:block;">Análise e Desenvolvimento de Sistemas (ADS)</strong>
+                UniFatecie · Out/2026 – Jun/2028 (Em andamento)
+              </li>
+              <li>
+                <strong style="color:#fff;display:block;">Ensino Técnico — Computer Science</strong>
+                Instituto Federal do Rio Grande do Sul (IFRS) · Concluído
+              </li>
+              <li>
+                <strong style="color:#fff;display:block;">Técnico em Marketing</strong>
+                ECIT Obdúlia Dantas · Concluído
+              </li>
+            </ul>
+            <div class="lang-pills">
+              <span class="lang-pill">Português · Nativo</span>
+              <span class="lang-pill">Inglês · Intermediário</span>
+              <span class="lang-pill">Espanhol · Intermediário</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         04 — O QUE POSSO ENTREGAR
+         ===================================================================== -->
+    <section id="entregas" class="section-light-alt">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">04 · Capacidade de Contribuição</span>
+          <h2 class="section-title">O Que Posso <span class="accent">Entregar</span></h2>
+          <p class="section-lead">
+            Uma combinação prática de desenvolvimento de software, administração de sistemas, monitoramento e automação que permite atuar com versatilidade em equipes modernas de tecnologia.
+          </p>
+        </header>
+
+        <div id="deliverables-grid" class="deliverables-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         05 — EXPERIÊNCIA PROFISSIONAL
+         ===================================================================== -->
+    <section id="experiencia" class="section-dark-alt">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">05 · Histórico Verificável</span>
+          <h2 class="section-title">Experiência <span class="accent">Profissional</span></h2>
+          <p class="section-lead">
+            Vivência real em atendimento técnico de alto volume, administração de ambientes corporativos Windows/Active Directory, redes de provedor e resolução estruturada de incidentes.
+          </p>
+        </header>
+
+        <div id="experience-timeline" class="timeline-wrapper"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         06 — PROJETOS E CONSTRUÇÕES
+         ===================================================================== -->
+    <section id="projetos" class="section-light">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">06 · Iniciativa na Prática</span>
+          <h2 class="section-title">Projetos e <span class="accent">Construções</span></h2>
+          <p class="section-lead">
+            Soluções desenvolvidas para resolver problemas reais de rede, suporte, produtividade e aprendizado em inteligência artificial — sem métricas inventadas e com total transparência sobre cada estágio.
+          </p>
+        </header>
+
+        <div id="project-filters" class="filter-bar" role="group" aria-label="Filtrar projetos por categoria">
+          <button type="button" class="filter-btn active" data-filter="todos">Todos os Projetos</button>
+          <button type="button" class="filter-btn" data-filter="engenharia">Engenharia &amp; Redes</button>
+          <button type="button" class="filter-btn" data-filter="operacoes">Operações &amp; ITSM</button>
+          <button type="button" class="filter-btn" data-filter="web">Web &amp; Protótipos</button>
+          <button type="button" class="filter-btn" data-filter="automacao">Automação</button>
+          <button type="button" class="filter-btn" data-filter="ia">Machine Learning &amp; IA</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         07 — STACK TECNOLÓGICA
+         ===================================================================== -->
+    <section id="stack" class="section-dark">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">07 · Ecossistema Técnico</span>
+          <h2 class="section-title">Stack <span class="accent">Tecnológica</span></h2>
+          <p class="section-lead">
+            Em vez de barras de porcentagem arbitrárias, cada tecnologia está classificada de acordo com meu contexto real de uso: experiência prática diária, projetos aplicados ou estudo e certificação.
+          </p>
+        </header>
+
+        <div class="stack-legend">
+          <span class="legend-item"><span class="level-dot level-pratica"></span> Experiência Prática</span>
+          <span class="legend-item"><span class="level-dot level-aplicado"></span> Projetos Aplicados</span>
+          <span class="legend-item"><span class="level-dot level-estudo"></span> Estudo &amp; Certificação</span>
+        </div>
+
+        <div id="stack-filters" class="filter-bar stack-filter-dark" role="group" aria-label="Filtrar tecnologias por área">
+          <button type="button" class="filter-btn active" data-category="Todas">Todas</button>
+          <button type="button" class="filter-btn" data-category="Desenvolvimento">Desenvolvimento</button>
+          <button type="button" class="filter-btn" data-category="Banco de Dados">Banco de Dados</button>
+          <button type="button" class="filter-btn" data-category="Cloud &amp; Infra">Cloud &amp; Infra</button>
+          <button type="button" class="filter-btn" data-category="IA &amp; Dados">IA &amp; Dados</button>
+          <button type="button" class="filter-btn" data-category="APIs &amp; Engenharia">APIs &amp; Engenharia</button>
+        </div>
+
+        <div id="stack-grid" class="stack-grid"></div>
+
+        <div class="certs-panel reveal-item">
+          <span class="bento-label">Validação Contínua · Certificações &amp; Cursos</span>
+          <h3 style="font-family:var(--font-display);font-size:1.35rem;color:#fff;">
+            Formação Complementar e Credenciais Verificadas
+          </h3>
+          <div id="certs-grid" class="certs-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         08 — DIFERENCIAIS
+         ===================================================================== -->
+    <section id="diferenciais" class="section-light-alt">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">08 · Valor Agregado</span>
+          <h2 class="section-title">Meus <span class="accent">Diferenciais</span></h2>
+          <p class="section-lead">
+            Características construídas na prática que somam diretamente ao ritmo colaborativo e multidisciplinar da Develcode.
+          </p>
+        </header>
+
+        <div id="diff-grid" class="diff-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         09 — MINHA PROPOSTA À DEVEL CODE
+         ===================================================================== -->
+    <section id="proposta" class="section-dark-alt">
+      <div class="container">
+        <header class="section-header reveal-item">
+          <span class="section-eyebrow">09 · Compromisso &amp; Visão</span>
+          <h2 class="section-title">Minha Proposta à <span class="accent">Devel Code</span></h2>
+        </header>
+
+        <div class="proposal-box reveal-item">
+          <p class="proposal-lead">
+            Não me apresento como um profissional sênior que já domina tudo. Apresento-me como alguém com <strong>base técnica diversificada, experiência real em suporte e infraestrutura, disciplina de aprendizado contínuo e iniciativa comprovada</strong> para construir soluções próprias e evoluir rapidamente em equipe.
+          </p>
+          <p style="color:var(--text-on-dark-muted);margin-bottom:24px;font-size:0.98rem;">
+            Estou aberto a oportunidades compatíveis com meu momento profissional — onde eu possa gerar valor desde os primeiros dias enquanto aprofundo minha trajetória dentro dos padrões de engenharia da Develcode:
+          </p>
+
+          <div class="roles-open-row">
+            <span class="role-open-pill">Desenvolvimento Júnior / Full Stack Júnior</span>
+            <span class="role-open-pill">Suporte Técnico &amp; Sustentação</span>
+            <span class="role-open-pill">Infraestrutura, Redes &amp; Cloud</span>
+            <span class="role-open-pill">Automação &amp; Operações de TI</span>
+          </div>
+
+          <div id="roadmap-grid" class="roadmap-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         10 — CONVITE PARA CONVERSAR
+         ===================================================================== -->
+    <section id="contato" class="section-light">
+      <div class="container">
+        <div class="contact-card reveal-item">
+          <span class="section-eyebrow" style="color:#93c5fd;">10 · Próximo Passo</span>
+          <h2 class="contact-quote">
+            “Talvez esta seja a primeira página de uma grande parceria.”
+          </h2>
+          <p class="contact-sub">
+            Agradeço pelo tempo dedicado a explorar esta apresentação. Estou à disposição para conversar com o time de People &amp; Culture ou liderança técnica da Develcode sobre como posso contribuir.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:glaucoguedes16@gmail.com?subject=Oportunidade%20na%20Develcode%20%E2%80%94%20Glauco%20Guedes" class="btn-primary">
+              Entrar em Contato por E-mail ↗
+            </a>
+            <a href="https://wa.me/5583999729699?text=Ol%C3%A1%20Glauco!%20Vi%20sua%20apresenta%C3%A7%C3%A3o%20para%20a%20Develcode%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
+              Conversar no WhatsApp ↗
+            </a>
+            <a href="https://github.com/glaucoguedes" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
+              Conhecer meu GitHub ↗
+            </a>
+            <a href="./assets/docs/Glauco-Guedes-Curriculo.pdf" download="Glauco-Guedes-Curriculo.pdf" class="btn-secondary-dark">
+              Baixar Currículo (PDF) ↓
+            </a>
+          </div>
+
+          <div class="contact-details-grid">
+            <div class="contact-info-box">
+              <span>E-mail Direto</span>
+              <a href="mailto:glaucoguedes16@gmail.com">glaucoguedes16@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="glaucoguedes16@gmail.com">Copiar e-mail</button>
+            </div>
+
+            <div class="contact-info-box">
+              <span>Telefone / WhatsApp</span>
+              <a href="tel:+5583999729699">(83) 99972-9699</a>
+              <button type="button" class="copy-btn" data-copy="(83) 99972-9699">Copiar telefone</button>
+            </div>
+
+            <div class="contact-info-box">
+              <span>LinkedIn &amp; GitHub</span>
+              <a href="https://www.linkedin.com/in/glauco-guedes" target="_blank" rel="noopener noreferrer">linkedin.com/in/glauco-guedes ↗</a>
+              <a href="https://github.com/glaucoguedes" target="_blank" rel="noopener noreferrer" style="font-size:0.82rem;color:#93c5fd;">github.com/glaucoguedes ↗</a>
+            </div>
+
+            <div class="contact-info-box">
+              <span>Localização &amp; Modelo</span>
+              <strong>Catolé do Rocha – PB</strong>
+              <small style="color:#cbd5e1;font-size:0.78rem;">Disponível para trabalho remoto</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;">DEVELCODE × GLAUCO GUEDES</strong> · Experiência digital desenvolvida sob medida para apresentação de candidatura profissional.
+      </div>
+      <div>
+        PWA Offline-Ready · HTML5 · CSS3 · ES Modules · Three.js
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Inspeção de Projeto -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-label="Detalhes do projeto">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span style="font-family:var(--font-mono);font-size:0.75rem;color:#93c5fd;">INSPEÇÃO TÉCNICA DO PROJETO</span>
+        <button type="button" id="btn-close-modal" class="btn-close-modal" aria-label="Fechar detalhes">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Assistente Integrado: DEVEL AI | CANDIDATURA DE GLAUCO -->
+  <button type="button" id="ai-fab" class="ai-fab" aria-label="Abrir assistente DEVEL AI">
+    <span>✦</span> DEVEL AI · Candidatura
+  </button>
+
+  <aside class="ai-drawer" id="ai-drawer" aria-label="Assistente de apresentação DEVEL AI">
+    <div class="ai-drawer-header">
+      <div>
+        <div class="ai-header-title">DEVEL AI | CANDIDATURA DE GLAUCO</div>
+        <div class="ai-header-sub">Assistente Local · Dados Verificados do Perfil</div>
+      </div>
+      <button type="button" id="btn-ai-close" class="btn-close-modal" aria-label="Fechar assistente">✕</button>
+    </div>
+
+    <div class="ai-messages" id="ai-messages">
+      <div class="ai-msg bot">
+        Olá! Sou o <strong>DEVEL AI</strong>, assistente de apresentação da candidatura de <strong>Glauco Guedes</strong> para a <strong>Develcode</strong>.<br><br>
+        Pergunte sobre trajetória, projetos técnicos, stack, certificações AWS, disponibilidade remota ou motivação para integrar o time.
+        <span class="ai-msg-meta">Base de Conhecimento Local · Sem API Keys expostas</span>
+      </div>
+    </div>
+
+    <div class="ai-chips" aria-label="Perguntas sugeridas">
+      <button type="button" class="ai-chip">Por que a Develcode?</button>
+      <button type="button" class="ai-chip">Quais são os projetos?</button>
+      <button type="button" class="ai-chip">Qual a stack técnica?</button>
+      <button type="button" class="ai-chip">Experiência profissional</button>
+      <button type="button" class="ai-chip">Formação e AWS</button>
+      <button type="button" class="ai-chip">Disponibilidade e vagas</button>
+    </div>
+
+    <form class="ai-form" id="ai-form">
+      <input type="text" id="ai-input" class="ai-input" placeholder="Pergunte sobre Glauco..." aria-label="Sua pergunta sobre Glauco">
+      <button type="submit" class="ai-send">Enviar</button>
+    </form>
+  </aside>
+
+  <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>

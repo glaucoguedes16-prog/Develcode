@@ -1,0 +1,58 @@
+/* ============================================================================
+   DEVELCODE × GLAUCO GUEDES — DESIGN TOKENS & BRAND SYSTEM
+   Inspirado na identidade visual oficial da Develcode (develcode.com.br)
+   ============================================================================ */
+
+:root {
+  /* Cores Institucionais Develcode */
+  --dc-blue: #0052ff;
+  --dc-blue-bright: #2979ff;
+  --dc-blue-glow: #4d8dff;
+  --dc-cyan: #38bdf8;
+  --dc-blue-deep: #0035a8;
+  --dc-blue-tint: rgba(0, 82, 255, 0.12);
+  --dc-blue-border: rgba(0, 82, 255, 0.34);
+
+  /* Superfícies Dark (Obsidian Tech) */
+  --bg-obsidian: #050811;
+  --bg-obsidian-2: #091020;
+  --bg-obsidian-card: rgba(13, 21, 39, 0.78);
+  --bg-obsidian-glass: rgba(10, 16, 30, 0.88);
+
+  /* Superfícies Light (Editorial Studio) */
+  --bg-studio: #f6f8fc;
+  --bg-studio-alt: #eef2f9;
+  --bg-studio-card: rgba(255, 255, 255, 0.94);
+
+  /* Tipografia & Contraste */
+  --text-on-dark: #f4f7ff;
+  --text-on-dark-muted: #a6b7d6;
+  --text-on-dark-subtle: #788bb0;
+
+  --text-on-light: #0a1020;
+  --text-on-light-muted: #3f4e6d;
+  --text-on-light-subtle: #647494;
+
+  /* Bordas & Sombras */
+  --border-dark: rgba(148, 179, 255, 0.15);
+  --border-dark-strong: rgba(41, 121, 255, 0.42);
+  --border-light: rgba(10, 16, 32, 0.09);
+  --shadow-blue: 0 18px 48px -12px rgba(0, 82, 255, 0.42);
+  --shadow-card-dark: 0 22px 54px -20px rgba(0, 0, 0, 0.72);
+  --shadow-card-light: 0 18px 44px -18px rgba(10, 22, 54, 0.12);
+
+  /* Fontes */
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Raios & Espaçamentos */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --container-max: 1240px;
+  --nav-height: 76px;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
